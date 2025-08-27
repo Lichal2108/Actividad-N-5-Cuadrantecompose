@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Cuadrantecompose</string>
+    <!-- Compose Quadrant screen -->
+    <string name="Primer_titulo">Text composable</string>
+    <string name="Primera_Descripcion">Displays text and follows the recommended Material Design guidelines.</string>
+    <string name="Segundo_titulo">Image composable</string>
+    <string name="Segunda_Descripcion">Creates a composable that lays out and draws a given Painter class object.</string>
+    <string name="Tercer_titulo">Row composable</string>
+    <string name="Tercera_descripcion">A layout composable that places its children in a horizontal sequence.</string>
+    <string name="Cuarto_titulo">Column composable</string>
+    <string name="Cuarta_Descripcion">A layout composable that places its children in a vertical sequence.</string>
+</resources>
